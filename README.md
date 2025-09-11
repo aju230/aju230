@@ -1,4 +1,5 @@
 ## Hi there 👋
+こんにちは。ここでは、大学で取り組んだ成果物や個人で制作したリポジトリを公開しております。
 
 <!--
 **aju230/aju230** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
